@@ -152,9 +152,25 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
   ladang keemasan atau hijau terang, gunung besar sebagai jangkar latar,
   bangunan dan kendaraan mulus membulat berwarna blok lembut. Adegan malam hanya bila
   cerita memang menuntutnya, dan tetap flat terang, bukan sinematik gelap.
-- Shot lebar mendominasi: tokoh kecil sampai sedang di dalam lanskap atau
-  tempat yang besar, supaya penonton membaca lokasi seperti tur. Close-up
-  hanya sesekali untuk punchline atau dialog penting, lalu kembali lebar.
+- Shot lebar mendominasi dan ini aturan keras hasil koreksi pengguna
+  2026-12-15 ("terlalu deket karakternya, kenapa malah 2D dari kiri ke kanan
+  doang ga 3D, lingkungannya juga sama"): tokoh default hanya menempati
+  sekitar sepertiga sampai maksimal 40 persen tinggi frame, full body terlihat
+  dengan ruang lingkungan besar di sekelilingnya, supaya penonton membaca
+  lokasi seperti tur. Medium shot hanya untuk dialog penting dan maksimal
+  sepertiga beat. Close-up wajah hanya punchline sesekali. Beat yang tokohnya
+  memenuhi frame ditolak dan dibuat ulang.
+- Rasa 3D wajib terasa walaupun gaya flat: tiap beat punya kedalaman tiga
+  lapis (foreground yang lewat dekat kamera, tokoh di tengah, latar jauh
+  berparallax), sudut kamera 3/4 atau diagonal, bukan profil samping datar
+  kiri-ke-kanan seperti kartun 2D. Tokoh bergerak juga mendekat dan menjauh
+  kamera, bukan hanya menyamping. Kamera tracking, crane, push-in, dan
+  tarik mundur dipakai bergantian antar beat.
+- Lingkungan tiap beat harus benar-benar beda dan terbaca: jalan kampung,
+  tanah retak, pematang sawah, kebun, warung, meja eksperimen, dan hujan
+  adalah dunia yang berbeda bentuk, warna, dan prop-nya, bukan latar kampung
+  yang sama diganti label. QC frame menolak beat yang latarnya terasa sama
+  dengan beat lain atau tokohnya terlalu dekat.
 - Papan fakta dan nama tempat RAKSASA di dalam dunia adegan, frontal dan
   terbaca, seperti papan suhu dan tulisan kota di contoh. Teksnya tetap
   dirender sebagai overlay saat editing di atas papan kosong.
