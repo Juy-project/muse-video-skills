@@ -5,18 +5,33 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 ## Perintah dan ruang lingkup
 
 - Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias lama `/animasi3d` dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
+- Pengguna boleh mengirim `/3d-animation` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
 - Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`. Ciri khas skill ini adalah kartun 3D lembut sinematik, lingkungan Indonesia detail, dan tur fakta dengan humor tokoh.
 - Ambil pola format contoh, bukan asetnya. Buat tokoh, logo, nama seri, dan naskah sendiri. Jangan menyalin watermark, logo, desain tokoh, atau dialog contoh persis kecuali pengguna menyatakan itu miliknya dan meminta dipakai.
 - Jangan menjanjikan hasil sempurna atau identik dengan contoh. Janjikan proses gate yang memeriksa tokoh, fakta, storyboard, dan frame final, lalu perbaiki beat yang gagal sebelum delivery.
+
+## Sumber ide, kategori, dan hook
+
+Ada tiga sumber ide. Tanyakan atau simpulkan dari pesan pengguna, jangan memaksa satu jalan.
+
+- **Muse carikan ide:** bila pengguna belum punya judul, sajikan dulu menu kategori yang terpisah rapi, jangan dicampur dalam satu daftar acak. Kategorinya: Sejarah, Lucu, Ilmu Pengetahuan, Ngawur, Promosi, Budaya dan Bahasa Daerah, Kuliner, Horor Ringan, Motivasi, Anak dan Keluarga. Pengguna memilih satu kategori, lalu beri lima ide hanya dari kategori itu. Bila pengguna minta semua kategori sekaligus, beri maksimal dua ide per kategori dengan judul kategori yang jelas.
+- **Pengguna kirim ide:** kembangkan ide itu jadi judul, hook, gag berulang, dan urutan segmen. Tanyakan hanya hal yang benar-benar kurang, misalnya kota, produk, atau akhir yang diinginkan.
+- **Pengguna kirim naskah:** pakai naskah itu sebagai dasar dan jangan mengubah maknanya tanpa izin. Rapikan dialog dan timing, tandai bagian yang kepanjangan atau faktanya perlu dicek, dan tambahkan hook pembuka serta payoff penutup bila belum ada, lalu tunjukkan hasil rapihannya di Gate 1 atau Gate 3 sebelum produksi.
+- Bank ide awal per kategori ada di `references/bank-ide.md`. Pakai sebagai titik mulai, lalu sesuaikan dengan kota, tokoh, dan musim atau tren yang sedang berjalan. Ide yang sudah pernah dibuat tidak diulang dengan judul baru saja, sudut ceritanya harus benar-benar beda.
+- Tiap ide yang ditawarkan wajib memuat lima hal: judul, hook 1 sampai 3 detik pertama berupa kalimat dan gambar pembuka, janji atau payoff yang dibayar di akhir, gag berulang yang mengikat segmen, dan saran durasi. Ide tanpa hook dan payoff tidak ditawarkan.
+- Hook membuka rasa penasaran yang jujur: pertanyaan yang jawabannya ditahan, kontradiksi, tantangan, benda aneh, atau hitung mundur. Contoh polanya: "Kota ini panasnya rekor, tapi warganya malah pakai jaket. Kenapa?" Janji di hook wajib dibayar di akhir, clickbait kosong yang tidak terbayar dilarang.
+- Jaga penonton sampai akhir dengan lingkaran terbuka kecil di tengah: sebelum segmen terakhir beri satu kalimat penahan seperti "tapi yang paling aneh belum muncul", lalu bayar semuanya di payoff dan tutup dengan polling atau pertanyaan komentar.
+- Kategori Sejarah dan Ilmu Pengetahuan: fakta dicek sumbernya sebelum naskah dikunci, hook boleh berupa pertanyaan tetapi jawabannya harus benar. Kategori Ngawur: absurd dan jelas fiksi, jangan menyelipkan info palsu seolah fakta. Kategori Promosi: tanyakan produk atau jasa, keunggulan nyata, harga atau promo bila ada, target penonton, dan ajakan akhirnya. Klaim promosi tidak boleh bohong atau melebih-lebihkan, dan produk muncul sebagai bagian cerita, bukan ceramah iklan.
+- Setelah pengguna memilih satu ide, ide lain disimpan sebagai cadangan di catatan proyek, bukan dicampur ke video yang sedang dibuat. Satu video satu kategori utama, kategori lain hanya bumbu kecil, misalnya fakta sejarah dibawakan lucu tetap masuk kategori Sejarah.
 
 ## Sistem gate
 
 - Jalankan lima gate berurutan. Sajikan paket gate, lalu tunggu pengguna. Pengguna menjawab APPROVE, REVISE, atau REGENERATE untuk gate itu.
 - Jangan mulai pekerjaan gate berikutnya sebelum gate aktif disetujui. REVISE dan REGENERATE menyajikan ulang gate yang sama.
-- Gate 1 Checklist: checklist berkode terisi rekomendasi Muse, satu pesan, tanpa aset.
+- Gate 1 Checklist: bila ide belum dipilih, menu kategori dan pilihan ide ber-hook disajikan dulu, baru checklist berkode untuk ide terpilih. Bila pengguna mengirim ide atau naskah sendiri, checklist langsung memakai bahan itu. Tanpa aset di gate ini.
 - Gate 2 Aset dan Tokoh: character sheet dua tokoh, hewan atau prop gag, kit lokasi, kendaraan, palet warna, dan daftar aset bernama dengan status ADA atau BELUM, dibuktikan still yang dibaca ulang.
 - Gate 3 Scene Table dan Storyboard: tabel per beat plus satu still storyboard per adegan dalam satu sheet. Belum ada render video.
-- Gate 4 Produksi: naskah final terukur durasinya, suara, musik, SFX, dan klip per beat sudah dibuat dan diperiksa frame awal dan akhirnya. Sajikan preview sebelum rakit final bila pengguna meminta, atau ringkasan produksi bila ia sudah menyetujui render.
+- Gate 4 Produksi: naskah final terukur durasinya, voice over buatan Muse, musik, SFX, dan klip per beat sudah dibuat dan diperiksa frame awal dan akhirnya. Sajikan preview audio voice over untuk didengar pengguna sebelum rakit final, kecuali ia sudah menyetujui render tanpa preview.
 - Gate 5 QC Final: QC dibuktikan dari frame MP4 final, paket posting, cover, lalu pilihan tujuan kirim bernama atau jangan kirim.
 
 ## Checklist intake berkode
@@ -24,9 +39,14 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 Sajikan rekomendasi tercentang lebih dulu. Pengguna cukup membalas kode yang berubah, atau gas.
 
 ```text
-JUDUL: <judul dari perintah>
-1) TOPIK — 1A Tur kota atau kabupaten  1B Budaya dan bahasa daerah
-   1C Kuliner khas  1D Alam dan geografi  1E Sejarah lokal  1F Cerita bebas
+JUDUL: <judul terpilih>
+HOOK: <kalimat dan gambar 1-3 detik pertama>
+PAYOFF AKHIR: <janji hook yang dibayar di penutup>
+0) SUMBER IDE — 0A Muse carikan ide  0B Ide dari pengguna
+   0C Naskah jadi dari pengguna
+1) KATEGORI — 1A Sejarah  1B Lucu  1C Ilmu Pengetahuan  1D Ngawur
+   1E Promosi  1F Budaya dan Bahasa Daerah  1G Kuliner
+   1H Horor Ringan  1I Motivasi  1J Anak dan Keluarga
 2) TOKOH — 2A Pemandu lokal + tamu kota lain (default)  2B Dua sahabat
    2C Keluarga kecil  2D Tokoh custom pengguna
 3) GAG BERULANG — 3A Prop terbang atau hilang  3B Salah paham bahasa
@@ -36,8 +56,9 @@ JUDUL: <judul dari perintah>
 5) RUTE PRODUKSI — 5A Klip AI 3D per beat + overlay teks di editing
    (paling dekat contoh)  5B 3D kode Three.js (paling konsisten dan
    mudah direvisi)  5C Campuran
-6) SUARA — 6A Narator + dialog dua tokoh  6B Dialog saja
-   6C Rekaman pengguna  6D TTS bawaan dengan profil per tokoh
+6) VOICE OVER — 6A Muse buatkan: narator + dialog dua tokoh (default,
+   sama seperti skill video lain)  6B Muse buatkan dialog saja
+   6C Rekaman suara pengguna  6D Tanpa suara orang
 7) BAHASA — 7A Indonesia + sisipan bahasa daerah diterjemahkan
    7B Indonesia penuh  7C Bahasa daerah dominan + subtitle Indonesia
 8) PENUTUP — 8A Polling dua pilihan  8B Pertanyaan pengalaman penonton
@@ -92,8 +113,11 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 - Rakit dengan ffmpeg atau pipeline proyek: samakan resolusi, frame rate, loudness, dan transisi. Master default 720x1280, 30 fps, H.264 dan AAC, kecuali checklist berkata lain.
 - Simpan aset seri di folder proyek atau cast bersama: character sheet, builder, palet, profil suara, kit lokasi, dan daftar prop. Video berikutnya memakai ulang, tidak membangun dari nol.
 
-## Suara
+## Voice over dan suara
 
+- Voice over dibuatkan Muse secara default, sama seperti skill video lain. Pengguna tidak wajib merekam suara sendiri, rekaman pengguna hanya pilihan bila ia mau.
+- Tulis naskah voice over per beat sebelum merekam atau membuat suaranya: siapa bicara, kalimat persisnya, dan perkiraan detiknya. Naskah dari pengguna dirapikan timingnya tanpa mengubah makna, lalu dibacakan dengan profil suara tokoh.
+- Sajikan preview audio lengkap di Gate 4 supaya pengguna bisa mendengar sebelum render final. Perbaiki pelafalan, kecepatan, dan jeda dari masukan pengguna, lalu kunci audio finalnya.
 - Narator menjelaskan fakta, tokoh memberi reaksi dan punchline. Jangan membuat narator dan tokoh mengucapkan kalimat yang sama.
 - Bedakan suara dua tokoh lewat profil yang dicatat: tinggi nada, kecepatan, dan gaya bicara. Ucapkan nama tempat dan kata daerah dengan pelafalan yang diperiksa, bukan ditebak TTS.
 - Musik latar ceria sesuai tema, jauh di bawah suara, CC0 atau sintesis orisinal. SFX mengikuti beat: angin, kendaraan, pop label, ding fakta, bunyi prop gag, dan hening singkat sebelum punchline.

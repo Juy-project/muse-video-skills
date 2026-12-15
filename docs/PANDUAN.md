@@ -249,7 +249,7 @@ Muse: (memproduksi 3 klip, QC frame+audio, lalu mengirim hasilnya untuk persetuj
 
 ### 3.10 `/3d-animation` — animasi 3D sinematik tur kota dan budaya
 
-Kirim `/3d-animation` diikuti judul atau topik, misalnya `/3d-animation Majalengka Kota Angin`. Muse menyajikan checklist berkode (Gate 1), mengunci character sheet pemandu lokal dan tamu (Gate 2), scene table dan storyboard (Gate 3), produksi klip per beat dengan teks overlay (Gate 4), lalu QC dari frame final dan paket posting (Gate 5). Ciri khasnya satu gag berulang yang mengikat tur fakta, bubble bahasa daerah plus terjemahan, label infografis, dan polling penutup. Detail lengkap ada di `skills/animasi_3d_video/SKILL.md`.
+Kirim `/3d-animation` diikuti judul atau topik, misalnya `/3d-animation Majalengka Kota Angin`. Belum punya ide juga bisa: kirim `/3d-animation` saja, Muse menyajikan pilihan ide per kategori yang terpisah (sejarah, lucu, ilmu pengetahuan, ngawur, promosi, budaya, kuliner, horor ringan, motivasi, anak dan keluarga), tiap ide lengkap dengan hook pembuka dan payoff penutup, tinggal pilih nomornya. Kamu juga boleh mengirim ide atau naskah sendiri. Voice over dibuatkan Muse seperti skill lain, dengan preview audio di Gate 4. Alurnya: checklist berkode (Gate 1), character sheet pemandu lokal dan tamu (Gate 2), scene table dan storyboard (Gate 3), produksi klip per beat dengan teks overlay (Gate 4), lalu QC dari frame final dan paket posting (Gate 5). Detail lengkap ada di `skills/animasi_3d_video/SKILL.md`, bank idenya di `skills/animasi_3d_video/references/bank-ide.md`.
 
 ### 3.11 Contoh hasil nyata — satu contoh terbaik per skill
 
