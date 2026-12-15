@@ -1,0 +1,5 @@
+name: "animasi_3d_video"
+title: "Animasi 3D Sinematik (/3d-animation)"
+description: "Buat video animasi 3D sinematik vertikal ala kartun Indonesia: dua tokoh terkunci (pemandu lokal + tamu), tur edukasi kota/budaya dengan gag berulang yang terbayar di akhir, kamera bergerak, label infografis, bubble dialog bahasa daerah + terjemahan, subtitle tebal, dan pertanyaan polling penutup. Dimulai dengan perintah /3d-animation diikuti judul atau topik, memakai lima approval gate."
+category: "Video"
+include_in_prompt: true
