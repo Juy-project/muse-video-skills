@@ -81,3 +81,6 @@ datar cerah, siang biru, tokoh sederhana bermata titik/garis yang kecil-sedang
 di shot lebar lanskap, papan fakta raksasa di dalam dunia, kendaraan dan hewan
 pendamping. Bukan Pixar realistis, bukan close-up sinematik, bukan malam gelap.
 Skill diperbarui mengunci gaya ini; tes gaya wajib lolos sebelum render penuh.
+Tes low-poly kotak-kotak juga ditolak pengguna ("terlalu kaku masih kotak
+kotak ga sama"). Gaya yang benar: 3D kartun halus membulat, permukaan mulus
+matte, shading lembut, tokoh lentur tidak kaku, lanskap painterly cerah.

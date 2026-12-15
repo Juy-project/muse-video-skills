@@ -6,7 +6,7 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 
 - Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias `/3d-cartoon`, `/animasi3d`, dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
 - Pengguna boleh mengirim `/3d-animation` atau `/3d-cartoon` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
-- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah diorama 3D low-poly flat shading seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
+- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah animasi 3D kartun halus membulat seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
 - Ambil pola format contoh, bukan asetnya. Buat tokoh, logo, nama seri, dan naskah sendiri. Jangan menyalin watermark, logo, desain tokoh, atau dialog contoh persis kecuali pengguna menyatakan itu miliknya dan meminta dipakai.
 - Jangan menjanjikan hasil sempurna atau identik dengan contoh. Janjikan proses gate yang memeriksa tokoh, fakta, storyboard, dan frame final, lalu perbaiki beat yang gagal sebelum delivery.
 
@@ -87,17 +87,19 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 Gaya contoh Majalengka BUKAN Pixar dan bukan 3D realistis lembut. Dua versi
 pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 
-- Diorama 3D low-poly flat shading seperti contoh: bentuk sederhana bersudut
-  lembut, warna datar cerah jenuh, garis tepi tegas, tekstur minimal seperti
-  maket kertas atau game kasual. Dilarang wajah Pixar realistis, kulit
-  mengkilap, mata besar berkaca-kaca, dan close-up sinematik lembut.
+- Animasi 3D kartun halus dan bulat seperti contoh: permukaan mulus lembut
+  seperti clay render matte, bentuk membulat lentur, warna cerah hangat,
+  shading lembut bergradasi, lanskap painterly. Dilarang low-poly kotak-kotak
+  atau faceted (ditolak pengguna: terlalu kaku), dilarang wajah Pixar
+  realistis, kulit mengkilap, mata besar berkaca-kaca, dan close-up
+  sinematik gelap.
 - Tokoh sederhana dewasa muda: badan ramping sekitar 5 sampai 6 kepala, wajah
   polos dengan mata titik atau garis, alis garis, hidung kecil, mulut garis
   yang membuka saat bicara. Pakaian blok warna jelas dengan satu aksesori
   penanda per tokoh, tanpa detail kain realistis.
 - Siang cerah sebagai default: langit biru bersih berawan kartun, sawah dan
   ladang keemasan atau hijau terang, gunung besar sebagai jangkar latar,
-  bangunan dan kendaraan low-poly berwarna blok. Adegan malam hanya bila
+  bangunan dan kendaraan mulus membulat berwarna blok lembut. Adegan malam hanya bila
   cerita memang menuntutnya, dan tetap flat terang, bukan sinematik gelap.
 - Shot lebar mendominasi: tokoh kecil sampai sedang di dalam lanskap atau
   tempat yang besar, supaya penonton membaca lokasi seperti tur. Close-up
@@ -173,7 +175,7 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 - Periksa semua teks dari frame final: ejaan, keterbacaan, safe zone, bubble menunjuk pembicara benar, angka dan sumber fakta benar.
 - Periksa audio: tidak clipping, musik tidak menutup dialog, subtitle sinkron, tidak ada hening mati yang tidak disengaja.
 - Periksa lip-sync dan identitas suara baris demi baris: suara yang terdengar adalah suara terkunci tokoh yang mulutnya bergerak, gerakan mulut mengikuti kata, pendengar tidak ikut menggerakkan mulut, dan narator tidak menempel pada mulut tokoh mana pun. Satu baris saja yang mulutnya diam atau suaranya tertukar berarti beat itu dibuat ulang sebelum delivery.
-- Periksa kesesuaian gaya dengan contoh: gaya diorama low-poly flat terang seperti contoh, bukan Pixar realistis dan bukan chibi, shot lebar lanskap, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
+- Periksa kesesuaian gaya dengan contoh: gaya 3D kartun halus membulat terang seperti contoh, bukan low-poly kotak-kotak dan bukan Pixar realistis dan bukan chibi, shot lebar lanskap, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
 - Verifikasi file dengan ffprobe: durasi, resolusi, frame rate, codec video dan audio. Laporkan kekurangan yang masih ada dengan jujur, jangan menyebut sempurna bila masih ada beat cacat.
 - Delivery berisi MP4 final, cover vertikal dari frame hook, judul, deskripsi 1 sampai 3 kalimat berakhir ajakan komentar, dan 5 sampai 10 hashtag termasuk #build_with_muse.
 - Setelah delivery, pilihan kirim menyebut tujuan dengan nama, misalnya Kirim ke tujuan A, Kirim ke tujuan B, dan Jangan kirim. Webhook yang masih placeholder tidak dipakai. Kirim hanya ke tujuan yang dipilih pengguna dan laporkan hasilnya.
