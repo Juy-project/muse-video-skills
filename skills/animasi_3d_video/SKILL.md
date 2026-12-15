@@ -51,8 +51,9 @@ PAYOFF AKHIR: <janji hook yang dibayar di penutup>
 1) KATEGORI — 1A Sejarah  1B Lucu  1C Ilmu Pengetahuan  1D Ngawur
    1E Promosi  1F Budaya dan Bahasa Daerah  1G Kuliner
    1H Horor Ringan  1I Motivasi  1J Anak dan Keluarga
-2) TOKOH — 2A Pemandu lokal + tamu kota lain (default)  2B Dua sahabat
-   2C Keluarga kecil  2D Tokoh custom pengguna
+2) TOKOH — 2A Asep ikat kepala biru + teman perjalanan (default)
+   2B Asep saja  2C Asep + keluarga kecil  2D Tokoh custom pengguna
+   BAJU ASEP: <kostum sesuai tema, ikat kepala biru selalu dipakai>
 3) GAG BERULANG — 3A Prop terbang atau hilang  3B Salah paham bahasa
    3C Hewan pengikut  3D Kendaraan rewel  3E Rekomendasi Muse
 4) DURASI — 4A 30 detik tes  4B 45-60 detik (default pertama)
@@ -102,6 +103,20 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
   Bukan Pixar, bukan clay halus, bukan tokoh ramping dewasa, bukan low-poly
   kotak-kotak. Latar sederhana flat cel-shaded mengikuti tokohnya, teks
   overlay besar dan jelas seperti kartu tantangan di referensi.
+- Tokoh utama seri adalah ASEP: wajah dan badan pemandu tipe Majalengka yang
+  disetujui pengguna, dengan ciri khas IKAT KEPALA BIRU seperti tokoh video
+  Claude, selalu dipakai dan tidak pernah berubah warna atau lepas, supaya
+  penonton langsung mengenalnya di video apa pun. Nama Asep dipakai di dialog
+  dan paket posting.
+- Baju Asep GANTI sesuai tema dan kategori ide video: default kaos oranye
+  celana biru sandal; Sejarah batik dan sarung; Kuliner celemek; Ilmu
+  Pengetahuan jas lab; Promosi kemeja rapi rompi; Lucu/Ngawur kostum absurd
+  sesuai gag; Horor Ringan jaket gelap dan senter; Budaya pakaian daerah
+  setempat; Anak dan Keluarga kaos cerah. Kostum dipilih di Gate 1 checklist
+  dan dikunci di Gate 2 character sheet, tidak berubah di tengah video
+  kecuali cerita menyebut ganti baju. Wajah, rambut, dan ikat kepala biru
+  tidak ikut berubah. Teman perjalanan Asep boleh berganti sesuai cerita,
+  misalnya tamu jaket puffer biru syal merah untuk tur kota.
 - Siang cerah sebagai default: langit biru bersih berawan kartun, sawah dan
   ladang keemasan atau hijau terang, gunung besar sebagai jangkar latar,
   bangunan dan kendaraan mulus membulat berwarna blok lembut. Adegan malam hanya bila
