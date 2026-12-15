@@ -54,3 +54,21 @@ pengguna menyatakan itu miliknya. Ambil pola produksinya, buat tokoh dan merek s
   Klip pendek per beat dan QC frame lebih aman daripada satu generate panjang.
 - Durasi contoh sekitar 113 detik. Untuk produksi pertama, 45-60 detik
   dengan 6-8 segmen biasanya lebih rapi, lalu naikkan setelah gaya terkunci.
+
+## Pelajaran dari produksi pertama "Kenapa Bulan Ikut Terus?" (2026-12-15)
+
+Versi pertama video bulan ditolak pengguna karena beda dari contoh. Penyebabnya
+dan aturan perbaikannya:
+
+- Tokoh dibuat chibi seperti anak kecil berkepala besar, sedangkan contoh
+  tokohnya dewasa muda berproporsi sekitar 5,5-6,5 kepala. Perbaikan: kunci
+  proporsi dewasa di character sheet dan bandingkan dengan frame contoh di Gate 2.
+- Mulut tokoh hampir selalu tertutup dan tersenyum sementara dialog terdengar,
+  sehingga terasa kaku dan seperti voice over ditempel di klip jalan.
+  Perbaikan: klip tes bicara per tokoh di Gate 2, klip dialog dibuat per baris
+  dengan kalimat persis dan perintah lip-sync, QC mulut per baris di Gate 4-5.
+- Suara harus satu tokoh satu suara terkunci sejak casting, tidak tertukar,
+  dan narator terpisah tanpa mulut tokoh yang bergerak.
+- Ritme versi pertama lambat: banyak beat hanya berjalan di satu kampung.
+  Contoh berpindah tempat, kendaraan, dan prop tiap segmen dengan potongan
+  2-4 detik dan gestur besar. Perbaikan: beat jalan pelan lebih dari 3 detik gagal.

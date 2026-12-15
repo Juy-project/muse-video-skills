@@ -4,9 +4,9 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 
 ## Perintah dan ruang lingkup
 
-- Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias lama `/animasi3d` dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
-- Pengguna boleh mengirim `/3d-animation` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
-- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`. Ciri khas skill ini adalah kartun 3D lembut sinematik, lingkungan Indonesia detail, dan tur fakta dengan humor tokoh.
+- Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias `/3d-cartoon`, `/animasi3d`, dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
+- Pengguna boleh mengirim `/3d-animation` atau `/3d-cartoon` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
+- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah kartun 3D sinematik tokoh dewasa muda seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
 - Ambil pola format contoh, bukan asetnya. Buat tokoh, logo, nama seri, dan naskah sendiri. Jangan menyalin watermark, logo, desain tokoh, atau dialog contoh persis kecuali pengguna menyatakan itu miliknya dan meminta dipakai.
 - Jangan menjanjikan hasil sempurna atau identik dengan contoh. Janjikan proses gate yang memeriksa tokoh, fakta, storyboard, dan frame final, lalu perbaiki beat yang gagal sebelum delivery.
 
@@ -33,9 +33,9 @@ Ada tiga sumber ide. Tanyakan atau simpulkan dari pesan pengguna, jangan memaksa
 - Jalankan lima gate berurutan. Sajikan paket gate, lalu tunggu pengguna. Pengguna menjawab APPROVE, REVISE, atau REGENERATE untuk gate itu.
 - Jangan mulai pekerjaan gate berikutnya sebelum gate aktif disetujui. REVISE dan REGENERATE menyajikan ulang gate yang sama.
 - Gate 1 Checklist: bila ide belum dipilih, menu kategori dan pilihan ide ber-hook disajikan dulu, baru checklist berkode untuk ide terpilih. Bila pengguna mengirim ide atau naskah sendiri, checklist langsung memakai bahan itu. Tanpa aset di gate ini.
-- Gate 2 Aset dan Tokoh: character sheet dua tokoh, hewan atau prop gag, kit lokasi, kendaraan, palet warna, dan daftar aset bernama dengan status ADA atau BELUM, dibuktikan still yang dibaca ulang.
+- Gate 2 Aset dan Tokoh: character sheet dua tokoh dewasa muda, hewan atau prop gag, kit lokasi, kendaraan, palet warna, tabel casting suara satu tokoh satu suara, dan klip tes bicara 3 sampai 5 detik per tokoh yang membuktikan mulut bergerak mengikuti dialognya. Semua dibuktikan still dan klip yang dibaca atau ditonton ulang. Render penuh dilarang sebelum tes bicara ini lolos.
 - Gate 3 Scene Table dan Storyboard: tabel per beat plus satu still storyboard per adegan dalam satu sheet. Belum ada render video.
-- Gate 4 Produksi: naskah final terukur durasinya, voice over buatan Muse, musik, SFX, dan klip per beat sudah dibuat dan diperiksa frame awal dan akhirnya. Sajikan preview audio voice over untuk didengar pengguna sebelum rakit final, kecuali ia sudah menyetujui render tanpa preview.
+- Gate 4 Produksi: naskah final terukur durasinya, voice over buatan Muse per tokoh, musik, SFX, dan klip per beat sudah dibuat dan diperiksa frame awal, tengah, dan akhirnya, termasuk gerakan mulut pembicara di tiap baris dialog. Sajikan preview audio voice over dan satu klip bicara contoh untuk didengar dan ditonton pengguna sebelum rakit final, kecuali ia sudah menyetujui render tanpa preview.
 - Gate 5 QC Final: QC dibuktikan dari frame MP4 final, paket posting, cover, lalu pilihan tujuan kirim bernama atau jangan kirim.
 
 ## Checklist intake berkode
@@ -60,8 +60,9 @@ PAYOFF AKHIR: <janji hook yang dibayar di penutup>
 5) RUTE PRODUKSI — 5A Klip AI 3D per beat + overlay teks di editing
    (paling dekat contoh)  5B 3D kode Three.js (paling konsisten dan
    mudah direvisi)  5C Campuran
-6) VOICE OVER — 6A Muse buatkan: narator + dialog dua tokoh (default,
-   sama seperti skill video lain)  6B Muse buatkan dialog saja
+6) VOICE OVER — 6A Muse buatkan: satu tokoh satu suara terkunci,
+   mulut bergerak mengikuti dialog, narator terpisah (default)
+   6B Muse buatkan dialog saja, tanpa narator
    6C Rekaman suara pengguna  6D Tanpa suara orang
 7) BAHASA — 7A Indonesia + sisipan bahasa daerah diterjemahkan
    7B Indonesia penuh  7C Bahasa daerah dominan + subtitle Indonesia
@@ -83,7 +84,9 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 
 ## Arah visual terkunci
 
-- Tokoh kartun 3D lembut: proporsi kepala agak besar, mata besar terbaca di layar HP, kulit dan kain shading halus, siluet pakaian berbeda jelas antar tokoh.
+- Tokoh kartun 3D dewasa muda seperti contoh Majalengka: proporsi badan sekitar 5,5 sampai 6,5 kepala, kepala tidak membesar, wajah dewasa dengan rahang, hidung, alis, dan mulut ekspresif yang jelas terlihat saat bicara. Dilarang gaya chibi, bayi, atau anak kecil berkepala raksasa kecuali pengguna secara eksplisit meminta tokoh anak. Mata terbaca di layar HP tanpa dibuat sebesar tokoh balita, rambut dan kain punya lipatan dan tekstur, siluet pakaian berbeda jelas antar tokoh.
+- Bandingkan character sheet dengan frame contoh sebelum Gate 2 disajikan: usia tokoh, proporsi kepala terhadap badan, detail wajah dan pakaian, serta kepadatan lingkungan harus terasa satu keluarga gaya. Bila tokoh terlihat jauh lebih kecil, imut, atau polos daripada contoh, buat ulang sebelum lanjut, jangan menunggu pengguna yang menemukan bedanya di video final.
+- Ritme contoh wajib ditiru: potongan cepat sekitar 2 sampai 4 detik, tokoh berpindah tempat atau berinteraksi dengan prop dan kendaraan di tiap segmen, gestur tangan besar saat menjelaskan, reaksi wajah berubah tiap beat. Beat yang isinya hanya berjalan pelan sambil tersenyum lebih dari 3 detik gagal dan harus diganti aksi.
 - Kunci identitas tiap tokoh di character sheet: bentuk wajah, rambut, warna kulit, pakaian utama, aksesori penanda, alas kaki, dan lima ekspresi dasar. Pakaian tidak berubah antar segmen kecuali cerita menyebut ganti kostum atau helm keselamatan.
 - Dunia Indonesia spesifik: kendaraan lokal, papan nama tempat, warung, sawah atau ladang, atap genteng, tiang listrik, vegetasi, dan penanda geografi besar yang muncul berulang sebagai jangkar lokasi.
 - Palet hangat jenuh dengan langit bersih untuk siang, atau satu mood waktu yang konsisten per video. Hindari warna pucat, latar kosong, dan properti generik tanpa fungsi cerita.
@@ -111,7 +114,7 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 ## Produksi per beat
 
 - Pecah video menjadi beat 3 sampai 6 detik. Satu beat satu aksi utama, satu gerak kamera, dan satu kalimat atau reaksi. Beat yang memuat dua aksi besar dipecah.
-- Rute klip AI: buat still storyboard yang disetujui dulu, lalu hasilkan klip pendek per beat dari still dan character sheet yang sama dengan `media.generate_video`. Periksa frame awal, tengah, dan akhir tiap klip sebelum lanjut. Klip gagal dibuat ulang hanya beat itu, bukan seluruh video.
+- Rute klip AI: buat still storyboard yang disetujui dulu, lalu hasilkan klip pendek per beat dari still dan character sheet yang sama dengan `media.generate_video`. Tiap klip dialog memuat nama pembicara, kalimat persis yang diucapkan, deskripsi suara tokoh itu, dan perintah gerakan mulut mengikuti kata per kata. Periksa frame awal, tengah, dan akhir tiap klip sebelum lanjut. Klip gagal, termasuk mulut diam atau kaku saat tokoh bicara, dibuat ulang hanya beat itu, bukan seluruh video.
 - Rute still: gunakan `media.generate_image` untuk character sheet dan storyboard, dengan referensi tokoh yang sama di tiap adegan. Minta latar dan papan tanpa teks penting, teks ditambah saat editing.
 - Rute 3D kode: bangun builder tokoh dan kit lokasi sekali, simpan untuk seri berikutnya, dan render dengan pola proyek video yang sudah ada. Pilih rute ini bila konsistensi seri dan revisi murah lebih penting daripada detail sinematik.
 - Rakit dengan ffmpeg atau pipeline proyek: samakan resolusi, frame rate, loudness, dan transisi. Master default 720x1280, 30 fps, H.264 dan AAC, kecuali checklist berkata lain.
@@ -120,6 +123,10 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 ## Voice over dan suara
 
 - Voice over dibuatkan Muse secara default, sama seperti skill video lain. Pengguna tidak wajib merekam suara sendiri, rekaman pengguna hanya pilihan bila ia mau.
+- Satu tokoh satu suara, terkunci sejak Gate 2 dalam tabel casting: nama tokoh, karakter suara, tinggi nada, kecepatan, aksen, dan contoh kalimat tesnya. Suara tokoh tidak boleh tertukar, berubah di tengah video, atau dipakai tokoh lain. Narator adalah suara ketiga yang terpisah, dan saat narator bicara tidak ada mulut tokoh yang bergerak seolah ia yang mengucapkan kalimat narator.
+- Mulut wajib bergerak mengikuti suara di semua dialog. Pembicara tampil di kamera dengan wajah cukup besar untuk melihat mulutnya, bibir dan rahang membuka menutup mengikuti suku kata, gestur kepala dan tangan mengikuti emosi kalimat, dan tokoh pendengar bereaksi dengan mulut tertutup. Tokoh yang hanya tersenyum diam sementara suaranya terdengar adalah kegagalan produksi, bukan gaya.
+- Urutan produksi dialog: kunci suara tiap tokoh lebih dulu, lalu buat klip bicara per baris dialog dengan kalimat dan suara tokoh itu sebagai acuan gerak mulut. Bila alat klip tidak menerima acuan audio, tulis kalimat persis dan perintah lip-sync di prompt klip, lalu cocokkan hasil klip dengan trek suara final saat editing dan geser atau buat ulang beat yang tidak sinkron. Jangan menempel voice over di atas klip jalan atau klip diam lalu menyebutnya dialog.
+- Buktikan lip-sync sebelum render penuh dengan klip tes bicara 3 sampai 5 detik per tokoh di Gate 2, dan periksa lagi tiap baris dialog di Gate 4 dari frame pada detik ucapannya: mulut terbuka bervariasi saat bicara, tertutup saat jeda, dan hanya mulut pembicara yang bergerak.
 - Tulis naskah voice over per beat sebelum merekam atau membuat suaranya: siapa bicara, kalimat persisnya, dan perkiraan detiknya. Naskah dari pengguna dirapikan timingnya tanpa mengubah makna, lalu dibacakan dengan profil suara tokoh.
 - Sajikan preview audio lengkap di Gate 4 supaya pengguna bisa mendengar sebelum render final. Perbaiki pelafalan, kecepatan, dan jeda dari masukan pengguna, lalu kunci audio finalnya.
 - Narator menjelaskan fakta, tokoh memberi reaksi dan punchline. Jangan membuat narator dan tokoh mengucapkan kalimat yang sama.
@@ -133,6 +140,8 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 - Periksa frame final per beat: wajah dan pakaian tokoh konsisten, tangan dan kaki wajar, tidak ada tokoh atau hewan berlebih, kendaraan utuh, prop gag berada di tempat yang benar menurut kontinuitas.
 - Periksa semua teks dari frame final: ejaan, keterbacaan, safe zone, bubble menunjuk pembicara benar, angka dan sumber fakta benar.
 - Periksa audio: tidak clipping, musik tidak menutup dialog, subtitle sinkron, tidak ada hening mati yang tidak disengaja.
+- Periksa lip-sync dan identitas suara baris demi baris: suara yang terdengar adalah suara terkunci tokoh yang mulutnya bergerak, gerakan mulut mengikuti kata, pendengar tidak ikut menggerakkan mulut, dan narator tidak menempel pada mulut tokoh mana pun. Satu baris saja yang mulutnya diam atau suaranya tertukar berarti beat itu dibuat ulang sebelum delivery.
+- Periksa kesesuaian gaya dengan contoh: tokoh dewasa muda bukan chibi, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
 - Verifikasi file dengan ffprobe: durasi, resolusi, frame rate, codec video dan audio. Laporkan kekurangan yang masih ada dengan jujur, jangan menyebut sempurna bila masih ada beat cacat.
 - Delivery berisi MP4 final, cover vertikal dari frame hook, judul, deskripsi 1 sampai 3 kalimat berakhir ajakan komentar, dan 5 sampai 10 hashtag termasuk #build_with_muse.
 - Setelah delivery, pilihan kirim menyebut tujuan dengan nama, misalnya Kirim ke tujuan A, Kirim ke tujuan B, dan Jangan kirim. Webhook yang masih placeholder tidak dipakai. Kirim hanya ke tujuan yang dipilih pengguna dan laporkan hasilnya.
