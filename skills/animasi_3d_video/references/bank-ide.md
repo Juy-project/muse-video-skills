@@ -142,3 +142,21 @@ mengirim ide atau naskah sendiri, bank ini bukan kewajiban.
 - **Hujan Pertama di Kampung.** Hook: tetes pertama jatuh di hidung
   tokoh, "Hujan datang." Payoff: semua warga keluar merayakan dengan
   cara masing-masing. Gag: payung terbesar dipakai hewan terkecil.
+
+## Ide serial ber-episode (1-2 menit per episode, cliffhanger tiap akhir)
+
+- **Asep dan Peta 12 Kota** (petualangan/edukasi): Asep menemukan peta tua,
+  tiap episode satu kota dan satu petunjuk, potongan peta terkumpul.
+  Cliffhanger ep1: nama kota terakhir di peta terhapus sendiri.
+- **Warung Asep: Belajar dari Nol** (motivasi/bisnis): Asep membuka warung
+  kecil, tiap episode satu masalah usaha dan satu pelajaran. Cliffhanger
+  ep1: pelanggan pertama ternyata pemilik warung saingan.
+- **Ikat Kepala Biru yang Berbisik** (ngawur/fantasi ringan): ikat kepala
+  Asep bisa bicara dan memberi petunjuk aneh tiap episode. Cliffhanger ep1:
+  ikat kepala menyebut nama yang tidak dikenal Asep.
+- **Misteri Bebek yang Selalu Muncul** (lucu/misteri ringan): bebek yang
+  sama muncul di semua tempat, Asep menyelidikinya semusim. Cliffhanger
+  ep1: bebek membawa kunci kecil di paruhnya.
+- **Asep Keliling Nusantara** (budaya/kuliner): tiap episode satu daerah,
+  satu kata bahasa daerah, satu kuliner, baju Asep menyesuaikan daerah.
+  Cliffhanger ep1: undangan misterius tanpa nama pengirim.

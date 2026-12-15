@@ -28,6 +28,36 @@ Ada tiga sumber ide. Tanyakan atau simpulkan dari pesan pengguna, jangan memaksa
 - Pengguna juga bisa bilang "ganti kategori" untuk pindah kategori, "lebih lucu", "lebih ngawur", "lebih serius", atau menyebut kota, produk, dan tokoh yang diinginkan, lalu batch berikutnya menyesuaikan arah itu. Bila satu ide hampir cocok, pengguna bisa bilang "yang ini tapi..." dan Muse memperbaiki hook atau gag-nya saja, bukan mengganti semuanya.
 - Di akhir tiap menu ide, selalu ingatkan pilihan gantinya dengan kalimat pendek, misalnya: "Kalau kurang menarik, bilang ganti saja, saya carikan batch lain." Produksi tidak pernah jalan dengan ide yang belum dipilih pengguna.
 
+## Mode serial ber-episode (alur panjang)
+
+Selain video lepas, skill ini punya mode serial: satu alur cerita panjang
+yang dipecah jadi episode-episode, dimulai dengan `/3D-cartoon serial`
+atau saat pengguna meminta cerita ber-episode.
+
+- Tiap episode berdurasi 1 sampai 2 menit (60-120 detik). Satu musim
+  direncanakan 8 sampai 12 episode dengan satu tujuan besar Asep yang jelas
+  sejak episode 1, misalnya mengumpulkan peta, mencari benda hilang, atau
+  membuka usaha. Baju Asep ganti sesuai tema episode, ikat kepala biru tetap.
+- Struktur tiap episode: hook 1-3 detik, rekap super singkat episode lalu
+  maksimal 3 detik (kecuali episode 1), masalah episode yang selesai sebagian
+  di akhir (payoff kecil wajib dibayar supaya penonton puas), lalu
+  CLIFFHANGER 3-5 detik terakhir yang membuka pertanyaan baru: tokoh misterius
+  muncul, benda penting hilang atau berubah, pintu terbuka, suara aneh, atau
+  kalimat terpotong. Tutup dengan teks "Episode berikutnya..." dan polling
+  tebakan penonton.
+- Cliffhanger harus jujur dan dibayar di episode berikutnya, bukan clickbait
+  kosong. Pertanyaan besar musim dijawab bertahap: tiap episode memberi satu
+  petunjuk baru, episode terakhir membayar semuanya.
+- Kontinuitas dikunci di bible serial per proyek: tujuan besar, daftar
+  episode dan statusnya, petunjuk yang sudah dibuka, cliffhanger terakhir,
+  tokoh dan kostum per episode, suara terkunci tiap tokoh. Episode baru
+  selalu membaca bible ini dulu supaya cerita tidak bertabrakan.
+- Ide serial ditawarkan per kategori yang sama seperti video lepas, tiap ide
+  memuat: judul serial, tujuan besar Asep, hook episode 1, contoh cliffhanger
+  episode 1, gag berulang semusim, dan perkiraan jumlah episode.
+- Gate tetap lima per episode. Gate 1 episode berikutnya otomatis memakai
+  cliffhanger episode lalu sebagai hook pembuka, pengguna cukup APPROVE.
+
 ## Sistem gate
 
 - Jalankan lima gate berurutan. Sajikan paket gate, lalu tunggu pengguna. Pengguna menjawab APPROVE, REVISE, atau REGENERATE untuk gate itu.
@@ -57,7 +87,8 @@ PAYOFF AKHIR: <janji hook yang dibayar di penutup>
 3) GAG BERULANG — 3A Prop terbang atau hilang  3B Salah paham bahasa
    3C Hewan pengikut  3D Kendaraan rewel  3E Rekomendasi Muse
 4) DURASI — 4A 30 detik tes  4B 45-60 detik (default pertama)
-   4C 90-115 detik seperti contoh  4D Custom
+   4C 90-115 detik seperti contoh  4D Serial 1-2 menit per episode
+   4E Custom
 5) RUTE PRODUKSI — 5A Klip AI 3D per beat + overlay teks di editing
    (paling dekat contoh)  5B 3D kode Three.js (paling konsisten dan
    mudah direvisi)  5C Campuran
