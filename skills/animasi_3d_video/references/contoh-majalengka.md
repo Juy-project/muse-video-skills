@@ -84,3 +84,9 @@ Skill diperbarui mengunci gaya ini; tes gaya wajib lolos sebelum render penuh.
 Tes low-poly kotak-kotak juga ditolak pengguna ("terlalu kaku masih kotak
 kotak ga sama"). Gaya yang benar: 3D kartun halus membulat, permukaan mulus
 matte, shading lembut, tokoh lentur tidak kaku, lanskap painterly cerah.
+
+Referensi kedua dari pengguna (2026-12-15): video hasil Claude "Episode 4
+Belajar dari Nol", 117 detik 1080x1920. Tokohnya kepala bulat besar, mata
+putih oval besar, pipi pink, outline ungu gelap tebal, cel shading dua nada,
+badan sederhana, rasa kartun buatan sendiri. Pengguna menegaskan gaya inilah
+yang ia mau: bagus seperti kartun buatan sendiri, walaupun belum sempurna.
