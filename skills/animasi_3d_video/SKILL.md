@@ -6,7 +6,7 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 
 - Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias `/3d-cartoon`, `/animasi3d`, dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
 - Pengguna boleh mengirim `/3d-animation` atau `/3d-cartoon` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
-- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah kartun 3D sinematik tokoh dewasa muda seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
+- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah diorama 3D low-poly flat shading seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
 - Ambil pola format contoh, bukan asetnya. Buat tokoh, logo, nama seri, dan naskah sendiri. Jangan menyalin watermark, logo, desain tokoh, atau dialog contoh persis kecuali pengguna menyatakan itu miliknya dan meminta dipakai.
 - Jangan menjanjikan hasil sempurna atau identik dengan contoh. Janjikan proses gate yang memeriksa tokoh, fakta, storyboard, dan frame final, lalu perbaiki beat yang gagal sebelum delivery.
 
@@ -84,15 +84,47 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 
 ## Arah visual terkunci
 
-- Tokoh kartun 3D dewasa muda seperti contoh Majalengka: proporsi badan sekitar 5,5 sampai 6,5 kepala, kepala tidak membesar, wajah dewasa dengan rahang, hidung, alis, dan mulut ekspresif yang jelas terlihat saat bicara. Dilarang gaya chibi, bayi, atau anak kecil berkepala raksasa kecuali pengguna secara eksplisit meminta tokoh anak. Mata terbaca di layar HP tanpa dibuat sebesar tokoh balita, rambut dan kain punya lipatan dan tekstur, siluet pakaian berbeda jelas antar tokoh.
-- Bandingkan character sheet dengan frame contoh sebelum Gate 2 disajikan: usia tokoh, proporsi kepala terhadap badan, detail wajah dan pakaian, serta kepadatan lingkungan harus terasa satu keluarga gaya. Bila tokoh terlihat jauh lebih kecil, imut, atau polos daripada contoh, buat ulang sebelum lanjut, jangan menunggu pengguna yang menemukan bedanya di video final.
-- Ritme contoh wajib ditiru: potongan cepat sekitar 2 sampai 4 detik, tokoh berpindah tempat atau berinteraksi dengan prop dan kendaraan di tiap segmen, gestur tangan besar saat menjelaskan, reaksi wajah berubah tiap beat. Beat yang isinya hanya berjalan pelan sambil tersenyum lebih dari 3 detik gagal dan harus diganti aksi.
-- Kunci identitas tiap tokoh di character sheet: bentuk wajah, rambut, warna kulit, pakaian utama, aksesori penanda, alas kaki, dan lima ekspresi dasar. Pakaian tidak berubah antar segmen kecuali cerita menyebut ganti kostum atau helm keselamatan.
-- Dunia Indonesia spesifik: kendaraan lokal, papan nama tempat, warung, sawah atau ladang, atap genteng, tiang listrik, vegetasi, dan penanda geografi besar yang muncul berulang sebagai jangkar lokasi.
-- Palet hangat jenuh dengan langit bersih untuk siang, atau satu mood waktu yang konsisten per video. Hindari warna pucat, latar kosong, dan properti generik tanpa fungsi cerita.
-- Bahan terbaca: kain, kayu, genteng, aspal, tanah, air sawah, dan logam kendaraan punya tekstur atau variasi nada. Warna datar plastik polos gagal di still check.
-- Cahaya satu matahari utama plus isian langit dan pantulan warna permukaan dominan. Bayangan kontak di bawah tokoh dan kendaraan wajib ada supaya tokoh tidak melayang.
-- Tokoh, kendaraan, dan prop tidak menembus benda padat. Roda menyentuh jalan, kaki menyentuh pijakan, tangan memegang prop yang benar-benar ada.
+Gaya contoh Majalengka BUKAN Pixar dan bukan 3D realistis lembut. Dua versi
+pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
+
+- Diorama 3D low-poly flat shading seperti contoh: bentuk sederhana bersudut
+  lembut, warna datar cerah jenuh, garis tepi tegas, tekstur minimal seperti
+  maket kertas atau game kasual. Dilarang wajah Pixar realistis, kulit
+  mengkilap, mata besar berkaca-kaca, dan close-up sinematik lembut.
+- Tokoh sederhana dewasa muda: badan ramping sekitar 5 sampai 6 kepala, wajah
+  polos dengan mata titik atau garis, alis garis, hidung kecil, mulut garis
+  yang membuka saat bicara. Pakaian blok warna jelas dengan satu aksesori
+  penanda per tokoh, tanpa detail kain realistis.
+- Siang cerah sebagai default: langit biru bersih berawan kartun, sawah dan
+  ladang keemasan atau hijau terang, gunung besar sebagai jangkar latar,
+  bangunan dan kendaraan low-poly berwarna blok. Adegan malam hanya bila
+  cerita memang menuntutnya, dan tetap flat terang, bukan sinematik gelap.
+- Shot lebar mendominasi: tokoh kecil sampai sedang di dalam lanskap atau
+  tempat yang besar, supaya penonton membaca lokasi seperti tur. Close-up
+  hanya sesekali untuk punchline atau dialog penting, lalu kembali lebar.
+- Papan fakta dan nama tempat RAKSASA di dalam dunia adegan, frontal dan
+  terbaca, seperti papan suhu dan tulisan kota di contoh. Teksnya tetap
+  dirender sebagai overlay saat editing di atas papan kosong.
+- Hewan pendamping kecil, kendaraan lokal, dan prop gag terlihat jelas dalam
+  shot lebar dan ikut bergerak antar segmen.
+- Bandingkan character sheet dan still adegan dengan frame contoh sebelum
+  Gate 2 disajikan: keluarga gaya, kerataan warna, kesederhanaan wajah,
+  kecerahan siang, dan skala tokoh terhadap lanskap harus sama. Bila hasilnya
+  terasa Pixar, realistis, gelap, atau close-up terus, buat ulang sebelum lanjut.
+- Ritme contoh wajib ditiru: potongan cepat sekitar 2 sampai 4 detik, tokoh
+  berpindah tempat atau berinteraksi dengan prop dan kendaraan di tiap
+  segmen, gestur jelas terbaca dari shot lebar, reaksi wajah berubah tiap
+  beat. Beat yang isinya hanya berjalan pelan lebih dari 3 detik gagal.
+- Kunci identitas tiap tokoh di character sheet: siluet, rambut atau penutup
+  kepala, warna blok pakaian, aksesori penanda, alas kaki, dan ekspresi dasar.
+  Pakaian tidak berubah antar segmen kecuali cerita menyebut ganti kostum
+  atau helm keselamatan.
+- Dunia Indonesia spesifik: angkot, motor bebek, sawah, warung, genteng,
+  papan nama tempat, tiang listrik, vegetasi, dan penanda geografi besar
+  yang muncul berulang sebagai jangkar lokasi.
+- Bayangan kontak sederhana di bawah tokoh dan kendaraan wajib ada supaya
+  tokoh tidak melayang. Tokoh, kendaraan, dan prop tidak menembus benda
+  padat; roda menyentuh jalan, kaki menyentuh pijakan.
 
 ## Kamera dan gerak
 
@@ -124,7 +156,7 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 
 - Voice over dibuatkan Muse secara default, sama seperti skill video lain. Pengguna tidak wajib merekam suara sendiri, rekaman pengguna hanya pilihan bila ia mau.
 - Satu tokoh satu suara, terkunci sejak Gate 2 dalam tabel casting: nama tokoh, karakter suara, tinggi nada, kecepatan, aksen, dan contoh kalimat tesnya. Suara tokoh tidak boleh tertukar, berubah di tengah video, atau dipakai tokoh lain. Narator adalah suara ketiga yang terpisah, dan saat narator bicara tidak ada mulut tokoh yang bergerak seolah ia yang mengucapkan kalimat narator.
-- Mulut wajib bergerak mengikuti suara di semua dialog. Pembicara tampil di kamera dengan wajah cukup besar untuk melihat mulutnya, bibir dan rahang membuka menutup mengikuti suku kata, gestur kepala dan tangan mengikuti emosi kalimat, dan tokoh pendengar bereaksi dengan mulut tertutup. Tokoh yang hanya tersenyum diam sementara suaranya terdengar adalah kegagalan produksi, bukan gaya.
+- Mulut wajib bergerak mengikuti suara di semua dialog. Pembicara tampil di kamera dengan wajah cukup besar untuk melihat mulut garisnya membuka, bibir dan rahang membuka menutup mengikuti suku kata, gestur kepala dan tangan mengikuti emosi kalimat, dan tokoh pendengar bereaksi dengan mulut tertutup. Tokoh yang hanya tersenyum diam sementara suaranya terdengar adalah kegagalan produksi, bukan gaya.
 - Urutan produksi dialog: kunci suara tiap tokoh lebih dulu, lalu buat klip bicara per baris dialog dengan kalimat dan suara tokoh itu sebagai acuan gerak mulut. Bila alat klip tidak menerima acuan audio, tulis kalimat persis dan perintah lip-sync di prompt klip, lalu cocokkan hasil klip dengan trek suara final saat editing dan geser atau buat ulang beat yang tidak sinkron. Jangan menempel voice over di atas klip jalan atau klip diam lalu menyebutnya dialog.
 - Buktikan lip-sync sebelum render penuh dengan klip tes bicara 3 sampai 5 detik per tokoh di Gate 2, dan periksa lagi tiap baris dialog di Gate 4 dari frame pada detik ucapannya: mulut terbuka bervariasi saat bicara, tertutup saat jeda, dan hanya mulut pembicara yang bergerak.
 - Tulis naskah voice over per beat sebelum merekam atau membuat suaranya: siapa bicara, kalimat persisnya, dan perkiraan detiknya. Naskah dari pengguna dirapikan timingnya tanpa mengubah makna, lalu dibacakan dengan profil suara tokoh.
@@ -141,7 +173,7 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 - Periksa semua teks dari frame final: ejaan, keterbacaan, safe zone, bubble menunjuk pembicara benar, angka dan sumber fakta benar.
 - Periksa audio: tidak clipping, musik tidak menutup dialog, subtitle sinkron, tidak ada hening mati yang tidak disengaja.
 - Periksa lip-sync dan identitas suara baris demi baris: suara yang terdengar adalah suara terkunci tokoh yang mulutnya bergerak, gerakan mulut mengikuti kata, pendengar tidak ikut menggerakkan mulut, dan narator tidak menempel pada mulut tokoh mana pun. Satu baris saja yang mulutnya diam atau suaranya tertukar berarti beat itu dibuat ulang sebelum delivery.
-- Periksa kesesuaian gaya dengan contoh: tokoh dewasa muda bukan chibi, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
+- Periksa kesesuaian gaya dengan contoh: gaya diorama low-poly flat terang seperti contoh, bukan Pixar realistis dan bukan chibi, shot lebar lanskap, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
 - Verifikasi file dengan ffprobe: durasi, resolusi, frame rate, codec video dan audio. Laporkan kekurangan yang masih ada dengan jujur, jangan menyebut sempurna bila masih ada beat cacat.
 - Delivery berisi MP4 final, cover vertikal dari frame hook, judul, deskripsi 1 sampai 3 kalimat berakhir ajakan komentar, dan 5 sampai 10 hashtag termasuk #build_with_muse.
 - Setelah delivery, pilihan kirim menyebut tujuan dengan nama, misalnya Kirim ke tujuan A, Kirim ke tujuan B, dan Jangan kirim. Webhook yang masih placeholder tidak dipakai. Kirim hanya ke tujuan yang dipilih pengguna dan laporkan hasilnya.

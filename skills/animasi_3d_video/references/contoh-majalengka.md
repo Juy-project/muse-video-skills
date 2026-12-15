@@ -72,3 +72,12 @@ dan aturan perbaikannya:
 - Ritme versi pertama lambat: banyak beat hanya berjalan di satu kampung.
   Contoh berpindah tempat, kendaraan, dan prop tiap segmen dengan potongan
   2-4 detik dan gestur besar. Perbaikan: beat jalan pelan lebih dari 3 detik gagal.
+
+## Koreksi gaya setelah v2 ditolak (2026-12-15)
+
+Pengguna menyatakan v2 "ga mirip sama sekali". Pemeriksaan ulang frame contoh
+menunjukkan keluarga gaya yang benar: diorama 3D low-poly flat shading, warna
+datar cerah, siang biru, tokoh sederhana bermata titik/garis yang kecil-sedang
+di shot lebar lanskap, papan fakta raksasa di dalam dunia, kendaraan dan hewan
+pendamping. Bukan Pixar realistis, bukan close-up sinematik, bukan malam gelap.
+Skill diperbarui mengunci gaya ini; tes gaya wajib lolos sebelum render penuh.
