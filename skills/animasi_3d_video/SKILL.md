@@ -93,10 +93,14 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
   atau faceted (ditolak pengguna: terlalu kaku), dilarang wajah Pixar
   realistis, kulit mengkilap, mata besar berkaca-kaca, dan close-up
   sinematik gelap.
-- Tokoh sederhana dewasa muda: badan ramping sekitar 5 sampai 6 kepala, wajah
-  polos dengan mata titik atau garis, alis garis, hidung kecil, mulut garis
-  yang membuka saat bicara. Pakaian blok warna jelas dengan satu aksesori
-  penanda per tokoh, tanpa detail kain realistis.
+- Tokoh kartun FLAT seperti contoh, ini kunci yang paling sering salah:
+  outline cokelat gelap tebal, warna cel datar tanpa volume 3D realistis,
+  kepala oval sederhana, mata oval hitam kecil, alis dan hidung garis, mulut
+  garis yang membuka saat bicara, rambut bentuk flat, badan ramping lengan
+  kaki panjang lentur, tangan sederhana. Bukan Pixar, bukan clay, bukan
+  tokoh 3D bervolume. Latar boleh lebih dimensional dan painterly, tokohnya
+  tetap flat ber-outline. Pakaian blok warna jelas dengan satu aksesori
+  penanda per tokoh.
 - Siang cerah sebagai default: langit biru bersih berawan kartun, sawah dan
   ladang keemasan atau hijau terang, gunung besar sebagai jangkar latar,
   bangunan dan kendaraan mulus membulat berwarna blok lembut. Adegan malam hanya bila
