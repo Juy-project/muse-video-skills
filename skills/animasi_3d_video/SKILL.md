@@ -197,6 +197,23 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 
 ## Kamera dan gerak
 
+- Bahasa kamera film kartun ala Majalengka, koreksi pengguna 2026-12-15:
+  "mainin kameranya biar keliatan kaya film kartun animasi sendiri, aku mau
+  persis kaya yang Majalengka". Kamera tidak pernah diam menonton tokoh jalan
+  menyamping. Tiap beat kamera BERMAIN: mulai lebar untuk reveal tempat lalu
+  push-in ke tokoh, atau mulai dekat pada prop lalu tarik mundur membuka
+  lanskap, orbit setengah lingkaran mengelilingi tokoh, crane naik-turun,
+  tracking mengikuti kendaraan, sudut rendah membuat papan fakta raksasa,
+  sudut tinggi membaca pola sawah atau jalan, foreground melintas menutup
+  frame sebagai transisi whip ke lokasi berikutnya.
+- Pola shot bergantian seperti film, bukan satu jarak terus: lebar lanskap,
+  medium dialog, reaksi dekat, lebar lagi. Tokoh berinteraksi fisik dengan
+  dunia tiap beat: naik motor, jongkok menyentuh tanah, memanjat, membuka
+  payung, menunjuk papan raksasa, dikejar gag. Beat yang isinya hanya dua
+  tokoh berjalan dan bicara di latar yang sama dinyatakan gagal.
+- Rasa buatan sendiri dijaga: gerak kamera halus tapi tidak sinematik
+  realistis, warna blok terang, outline gelap, gestur besar terbaca.
+
 - Kamera hampir selalu bergerak dengan tujuan: tracking menyamping mengikuti perjalanan, push-in ke reaksi, tarik mundur untuk reveal tempat, crane atau aerial pendek untuk skala, close-up prop gag, shot frontal untuk papan fakta.
 - Tulis per beat sudut, gerak, dan titik fokusnya di scene table. Shot diam hanya untuk punchline yang memang butuh jeda, dan tetap beri gerak dunia kecil.
 - Transisi antar segmen memakai gerak yang menyambung: whip-pan searah perjalanan, prop gag melintasi frame, kendaraan melewati kamera, atau papan nama mengisi frame lalu membuka lokasi baru.
