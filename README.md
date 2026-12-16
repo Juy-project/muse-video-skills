@@ -1,3 +1,9 @@
+<div align="center">
+
+![Muse Video Skills by Juy Veyra](assets/banner-juy-veyra.png)
+
+</div>
+
 # Muse Video Skills by Juy Veyra
 
 > Koleksi skill video AI oleh **Juy Veyra** — project hasil pecut AI 🤖🎬, termasuk skill `/3D-cartoon` dengan tokoh utama Asep berikat kepala biru. Lisensi MIT.
