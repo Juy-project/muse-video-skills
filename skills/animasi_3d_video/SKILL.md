@@ -6,7 +6,7 @@ Buat video vertikal animasi 3D kartun Indonesia yang terasa seperti film pendek:
 
 - Mulai workflow ini saat pengguna mengirim `/3d-animation` diikuti judul atau topik. Alias `/3d-cartoon`, `/animasi3d`, dan `/3d` tetap diterima, begitu juga permintaan buat animasi 3D seperti contoh.
 - Pengguna boleh mengirim `/3d-animation` atau `/3d-cartoon` tanpa judul untuk minta dicarikan ide, mengirim ide sendiri, atau mengirim naskah jadi. Ketiga jalan itu sah dan masuk ke gate yang sama.
-- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah animasi 3D kartun halus membulat seperti contoh Majalengka, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
+- Bedakan dari skill lain: bukan tokoh kotak `/roblox`, bukan low-poly sepeda `/onthel`, bukan flat `/storybook`, bukan motion graphics `/motion`, dan bukan kartun anak chibi. Ciri khas skill ini adalah tokoh tipe contoh Majalengka yang disetujui pengguna: flat cel-shaded ber-outline gelap, wajah sederhana, rasa kartun buatan sendiri, lingkungan Indonesia detail, aksi cepat berpindah tempat, dialog yang mulutnya bergerak mengikuti suara, dan tur fakta dengan humor tokoh.
 - Ambil pola format contoh, bukan asetnya. Buat tokoh, logo, nama seri, dan naskah sendiri. Jangan menyalin watermark, logo, desain tokoh, atau dialog contoh persis kecuali pengguna menyatakan itu miliknya dan meminta dipakai.
 - Jangan menjanjikan hasil sempurna atau identik dengan contoh. Janjikan proses gate yang memeriksa tokoh, fakta, storyboard, dan frame final, lalu perbaiki beat yang gagal sebelum delivery.
 
@@ -63,7 +63,7 @@ atau saat pengguna meminta cerita ber-episode.
 - Jalankan lima gate berurutan. Sajikan paket gate, lalu tunggu pengguna. Pengguna menjawab APPROVE, REVISE, atau REGENERATE untuk gate itu.
 - Jangan mulai pekerjaan gate berikutnya sebelum gate aktif disetujui. REVISE dan REGENERATE menyajikan ulang gate yang sama.
 - Gate 1 Checklist: bila ide belum dipilih, menu kategori dan pilihan ide ber-hook disajikan dulu, baru checklist berkode untuk ide terpilih. Bila pengguna mengirim ide atau naskah sendiri, checklist langsung memakai bahan itu. Tanpa aset di gate ini.
-- Gate 2 Aset dan Tokoh: character sheet dua tokoh dewasa muda, hewan atau prop gag, kit lokasi, kendaraan, palet warna, tabel casting suara satu tokoh satu suara, dan klip tes bicara 3 sampai 5 detik per tokoh yang membuktikan mulut bergerak mengikuti dialognya. Semua dibuktikan still dan klip yang dibaca atau ditonton ulang. Render penuh dilarang sebelum tes bicara ini lolos.
+- Gate 2 Aset dan Tokoh: character sheet Asep berikat kepala biru dan teman perjalanannya sesuai cerita (tipe tokoh contoh Majalengka yang disetujui pengguna, bukan tokoh ramping dewasa), hewan atau prop gag, kit lokasi, kendaraan, palet warna, tabel casting suara satu tokoh satu suara, dan klip tes bicara 3 sampai 5 detik per tokoh yang membuktikan mulut bergerak mengikuti dialognya. Semua dibuktikan still dan klip yang dibaca atau ditonton ulang. Render penuh dilarang sebelum tes bicara ini lolos.
 - Gate 3 Scene Table dan Storyboard: tabel per beat plus satu still storyboard per adegan dalam satu sheet. Belum ada render video.
 - Gate 4 Produksi: naskah final terukur durasinya, voice over buatan Muse per tokoh, musik, SFX, dan klip per beat sudah dibuat dan diperiksa frame awal, tengah, dan akhirnya, termasuk gerakan mulut pembicara di tiap baris dialog. Sajikan preview audio voice over dan satu klip bicara contoh untuk didengar dan ditonton pengguna sebelum rakit final, kecuali ia sudah menyetujui render tanpa preview.
 - Gate 5 QC Final: QC dibuktikan dari frame MP4 final, paket posting, cover, lalu pilihan tujuan kirim bernama atau jangan kirim.
@@ -119,14 +119,12 @@ PILIHAN MUSE untuk judul ini: <kode-kode>
 Gaya contoh Majalengka BUKAN Pixar dan bukan 3D realistis lembut. Dua versi
 pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 
-- Animasi 3D kartun halus dan bulat seperti contoh: permukaan mulus lembut
-  seperti clay render matte, bentuk membulat lentur, warna cerah hangat,
-  shading lembut bergradasi, lanskap painterly. Dilarang low-poly kotak-kotak
-  atau faceted (ditolak pengguna: terlalu kaku), dilarang wajah Pixar
-  realistis, kulit mengkilap, mata besar berkaca-kaca, dan close-up
-  sinematik gelap.
-- Tokoh kartun buatan sendiri seperti referensi pengguna (video Majalengka
-  dan video hasil Claude "Belajar dari Nol"): kepala bulat BESAR, wajah flat
+- Dilarang keluarga gaya yang sudah ditolak pengguna: Pixar/close-up malam,
+  diorama low-poly kotak-kotak yang kaku atau faceted, clay halus dengan
+  shading lembut bergradasi, tokoh ramping dewasa, wajah Pixar realistis,
+  kulit mengkilap, mata besar berkaca-kaca, dan close-up sinematik gelap.
+- Tokoh kartun buatan sendiri persis tipe contoh Majalengka yang disetujui
+  pengguna: kepala bulat BESAR, wajah flat
   cel-shaded dua nada, outline ungu gelap tebal, mata putih oval besar pupil
   hitam, pipi pink bulat, hidung kecil, mulut oval gelap membuka-menutup
   mengikuti dialog, badan kecil sederhana, lengan kaki pendek sederhana,
@@ -135,8 +133,8 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
   kotak-kotak. Latar sederhana flat cel-shaded mengikuti tokohnya, teks
   overlay besar dan jelas seperti kartu tantangan di referensi.
 - Tokoh utama seri adalah ASEP: wajah dan badan pemandu tipe Majalengka yang
-  disetujui pengguna, dengan ciri khas IKAT KEPALA BIRU seperti tokoh video
-  Claude, selalu dipakai dan tidak pernah berubah warna atau lepas, supaya
+  disetujui pengguna, dengan ciri khas IKAT KEPALA BIRU yang selalu dipakai
+  dan tidak pernah berubah warna atau lepas, supaya
   penonton langsung mengenalnya di video apa pun. Nama Asep dipakai di dialog
   dan paket posting.
 - Baju Asep GANTI sesuai tema dan kategori ide video: default kaos oranye
@@ -234,7 +232,7 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 - Pecah video menjadi beat 3 sampai 6 detik. Satu beat satu aksi utama, satu gerak kamera, dan satu kalimat atau reaksi. Beat yang memuat dua aksi besar dipecah.
 - Rute klip AI: buat still storyboard yang disetujui dulu, lalu hasilkan klip pendek per beat dari still dan character sheet yang sama dengan `media.generate_video`. Tiap klip dialog memuat nama pembicara, kalimat persis yang diucapkan, deskripsi suara tokoh itu, dan perintah gerakan mulut mengikuti kata per kata. Periksa frame awal, tengah, dan akhir tiap klip sebelum lanjut. Klip gagal, termasuk mulut diam atau kaku saat tokoh bicara, dibuat ulang hanya beat itu, bukan seluruh video.
 - Rute still: gunakan `media.generate_image` untuk character sheet dan storyboard, dengan referensi tokoh yang sama di tiap adegan. Minta latar dan papan tanpa teks penting, teks ditambah saat editing.
-- Rute 3D kode: bangun builder tokoh dan kit lokasi sekali, simpan untuk seri berikutnya, dan render dengan pola proyek video yang sudah ada. Pilih rute ini bila konsistensi seri dan revisi murah lebih penting daripada detail sinematik.
+- Rute 3D kode/puppet hanya bila pengguna secara eksplisit memilihnya untuk video itu. Jangan pernah mengganti rute klip AI yang diminta pengguna dengan animasi kode/puppet sebagai jalan pintas saat klip gagal, kena limit, atau tidak tersedia; katakan jujur, simpan rencana beat-nya, dan tunggu atau jadwalkan lanjutannya sesuai keputusan pengguna.
 - Rakit dengan ffmpeg atau pipeline proyek: samakan resolusi, frame rate, loudness, dan transisi. Master default 720x1280, 30 fps, H.264 dan AAC, kecuali checklist berkata lain.
 - Simpan aset seri di folder proyek atau cast bersama: character sheet, builder, palet, profil suara, kit lokasi, dan daftar prop. Video berikutnya memakai ulang, tidak membangun dari nol.
 
@@ -259,7 +257,7 @@ pertama ditolak pengguna karena salah keluarga gaya ini. Kunci gaya berikut:
 - Periksa semua teks dari frame final: ejaan, keterbacaan, safe zone, bubble menunjuk pembicara benar, angka dan sumber fakta benar.
 - Periksa audio: tidak clipping, musik tidak menutup dialog, subtitle sinkron, tidak ada hening mati yang tidak disengaja.
 - Periksa lip-sync dan identitas suara baris demi baris: suara yang terdengar adalah suara terkunci tokoh yang mulutnya bergerak, gerakan mulut mengikuti kata, pendengar tidak ikut menggerakkan mulut, dan narator tidak menempel pada mulut tokoh mana pun. Satu baris saja yang mulutnya diam atau suaranya tertukar berarti beat itu dibuat ulang sebelum delivery.
-- Periksa kesesuaian gaya dengan contoh: gaya 3D kartun halus membulat terang seperti contoh, bukan low-poly kotak-kotak dan bukan Pixar realistis dan bukan chibi, shot lebar lanskap, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, atau seperti kartun anak padahal contohnya kartun dewasa dinyatakan belum lolos, walaupun semua frame-nya rapi.
+- Periksa kesesuaian gaya dengan contoh: tokoh tipe Majalengka flat cel-shaded ber-outline gelap dengan wajah sederhana dan rasa kartun buatan sendiri, bukan Pixar, bukan clay halus, bukan tokoh ramping dewasa, bukan low-poly kotak-kotak, dan bukan chibi; shot bergantian lebar lanskap/medium dialog/reaksi dekat dengan kamera yang dimainkan (push-in, tarik mundur, orbit, crane, tracking, sudut rendah/tinggi, foreground melintas), lingkungan beda total tiap beat, aksi dan perpindahan tempat terasa cepat, gestur dan ekspresi hidup. Video yang terasa lambat, kaku, tokohnya memenuhi frame, atau gerakannya datar menyamping kiri-ke-kanan seperti 2D dinyatakan belum lolos, walaupun semua frame-nya rapi.
 - Verifikasi file dengan ffprobe: durasi, resolusi, frame rate, codec video dan audio. Laporkan kekurangan yang masih ada dengan jujur, jangan menyebut sempurna bila masih ada beat cacat.
 - Delivery berisi MP4 final, cover vertikal dari frame hook, judul, deskripsi 1 sampai 3 kalimat berakhir ajakan komentar, dan 5 sampai 10 hashtag termasuk #build_with_muse.
 - Setelah delivery, pilihan kirim menyebut tujuan dengan nama, misalnya Kirim ke tujuan A, Kirim ke tujuan B, dan Jangan kirim. Webhook yang masih placeholder tidak dipakai. Kirim hanya ke tujuan yang dipilih pengguna dan laporkan hasilnya.
