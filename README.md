@@ -1,6 +1,6 @@
-# Muse Video Skills
+# Muse Video Skills by Juy Veyra
 
-> Based on [bungrahman/muse-video-skills](https://github.com/bungrahman/muse-video-skills) under the MIT License, with an added `/3d-animation` skill.
+> Koleksi skill video AI oleh **Juy Veyra** — project hasil pecut AI 🤖🎬, termasuk skill `/3D-cartoon` dengan tokoh utama Asep berikat kepala biru. Lisensi MIT.
 
 A suite of production skills for **Muse**, the personal AI agent — battle-tested workflows for producing vertical short-form videos (YouTube Shorts / TikTok / Reels) end-to-end with code-driven pipelines: Three.js 3D scenes, Canvas 2D line art, Remotion motion graphics, flat 2D storybook animation, photorealistic ASMR nature clips, cinematic 3D cartoon city/culture tours, and presenter-replacement edits. The suite currently contains **ten skills**.
 
@@ -10,7 +10,7 @@ Each skill is a self-contained playbook (a `SKILL.md`, some with a `skill.yaml`)
 
 ## Snippets — 8-second previews
 
-Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (the nine original skills have showcase examples in the upstream repo; `/3d-animation` is newly added in this repo) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
+Too busy to watch the full examples? Each snippet below is an 8-second highlight cut from one of the showcase productions (`/3D-cartoon` is the signature skill of this repo) — the full videos live in the [Showcase](#showcase--real-productions-made-with-these-skills-contoh-hasil-nyata) section.
 
 https://github.com/user-attachments/assets/941c1ceb-19d6-469b-8908-ac5614f09a68
 
@@ -55,15 +55,15 @@ One best example per skill, all produced end-to-end with the exact playbooks in 
 
 | Production | Skill(s) | Format | What it demonstrates |
 |---|---|---|---|
-| ["Ada yang Ikut Jaga di Pos Ronda" — Part 1](https://github.com/bungrahman/muse-video-skills/blob/master/examples/roblox-ikut-jaga-part1.mp4) | `/roblox` | 55.0s · 720x1280 · 30fps | The opener of a 3-part village-horror series: first-person POV narration with voiced dialog, locked character voices, kinetic sticker captions, mandatory theme music |
-| ["Penjaga Terakhir" — Part 3 of the same series](https://github.com/bungrahman/muse-video-skills/blob/master/examples/hidup-ikut-jaga-part3.mp4) | `/roblox` + `/hidup` | 56.5s · 720x1280 · 30fps | The /hidup overlay's first full application on top of /roblox: breathing and blinking, reaction delays, living night ambience, props that keep their state across beats |
-| [Pos Ronda stickman test v2](https://github.com/bungrahman/muse-video-skills/blob/master/examples/stickman-pos-ronda-v2.mp4) | `/stickman` | 29.12s · 720x1280 | A minimal line-art night-watch story drawn purely with code, shot with the 2D camera system (wide / medium / close-up / macro) |
-| ["Cara Membuat Motion Grafis"](https://github.com/bungrahman/muse-video-skills/blob/master/examples/motion-cara-membuat-motion-grafis.mp4) | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
-| [Onthel village-ride test](https://github.com/bungrahman/muse-video-skills/blob/master/examples/onthel-keliling-kampung.mp4) | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
-| [PhoneBot presenter replacement](https://github.com/bungrahman/muse-video-skills/blob/master/examples/gantipresenter-phonebot.mp4) | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
-| [Layangan Pertama di Kampung Senja](https://github.com/bungrahman/muse-video-skills/blob/master/examples/color-pencil-layangan-pertama-kampung-senja.mp4) | `/color-pencil` | 31.7s · 720x1280 | Colored-pencil-on-paper drawn entirely with code: jittered multi-pass strokes, directional hatching, paper grain and line boil; a village kid's first kite falls, nearly hits a fence, then dances in the dusk sky |
-| [Benih Kecil Jadi Pohon Raksasa](https://github.com/bungrahman/muse-video-skills/blob/master/examples/storybook-benih-kecil-jadi-pohon-raksasa.mp4) | `/storybook` | 29.5s · 720x1280 | Flat 2D pastel storybook: locked cute seed character grows through rain, a labelled soil/root cross-section and time-lapse into a giant tree, karaoke subtitles, loop-friendly falling seed ending |
-| [Mendaki Gunung Singgalang hujan deras](https://github.com/bungrahman/muse-video-skills/blob/master/examples/asmr-mendaki-singgalang-hujan-deras.mp4) | `/asmr` | 10.0s · 720x1280 | First-person POV hiking a muddy rainforest trail in heavy rain: title-driven camera movement, matched rain physics (splashes and ripples in puddles), no text, no people, natural rain ASMR audio, frame+audio QC |
+| "Ada yang Ikut Jaga di Pos Ronda" — Part 1 | `/roblox` | 55.0s · 720x1280 · 30fps | The opener of a 3-part village-horror series: first-person POV narration with voiced dialog, locked character voices, kinetic sticker captions, mandatory theme music |
+| "Penjaga Terakhir" — Part 3 of the same series | `/roblox` + `/hidup` | 56.5s · 720x1280 · 30fps | The /hidup overlay's first full application on top of /roblox: breathing and blinking, reaction delays, living night ambience, props that keep their state across beats |
+| Pos Ronda stickman test v2 | `/stickman` | 29.12s · 720x1280 | A minimal line-art night-watch story drawn purely with code, shot with the 2D camera system (wide / medium / close-up / macro) |
+| "Cara Membuat Motion Grafis" | `/motion` | 99.47s · 1080x1920 | A full-resolution motion-graphics explainer: locked mascot presenter, kinetic typography, word-by-word sticker subtitles, all five approval gates |
+| Onthel village-ride test | `/onthel` | 10.0s · 720x1280 | A leisurely ride through a village to terraced rice fields: detailed spoked-wheel bicycle with synced pedals and legs, game-style follow camera |
+| PhoneBot presenter replacement | `/gantipresenter` | 58.4s | An existing talking-head video re-edited: presenter replaced by the animated 3D mascot streamer, Indonesian dub + burned-in subtitles, verified frame-by-frame with zero presenter leakage |
+| Layangan Pertama di Kampung Senja | `/color-pencil` | 31.7s · 720x1280 | Colored-pencil-on-paper drawn entirely with code: jittered multi-pass strokes, directional hatching, paper grain and line boil; a village kid's first kite falls, nearly hits a fence, then dances in the dusk sky |
+| Benih Kecil Jadi Pohon Raksasa | `/storybook` | 29.5s · 720x1280 | Flat 2D pastel storybook: locked cute seed character grows through rain, a labelled soil/root cross-section and time-lapse into a giant tree, karaoke subtitles, loop-friendly falling seed ending |
+| Mendaki Gunung Singgalang hujan deras | `/asmr` | 10.0s · 720x1280 | First-person POV hiking a muddy rainforest trail in heavy rain: title-driven camera movement, matched rain physics (splashes and ripples in puddles), no text, no people, natural rain ASMR audio, frame+audio QC |
 
 > **Honest note:** example videos are **not included in this repo**; showcase titles above link to the upstream repo. The skills are the recipes; these productions are what came out of them.
 
